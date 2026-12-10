@@ -44,13 +44,7 @@ def parse_blast_output(input_file: str, output_file: str) -> None:
     print(f"BLAST results parsed and saved to: {output_file}")
 
 if __name__ == "__main__":
-    # Примеры вызова функций:
-    
-    # 1. Конвертация FASTA
-    # convert_multiline_fasta_to_oneline("example_data/multiline.fasta")
-    
-    # 2. Парсинг BLAST
-    # parse_blast_output("example_data/example_blast_results.txt", "best_hits.txt")
+   
     pass
             
     print(f"FASTA converted successfully: {output_fasta}")
